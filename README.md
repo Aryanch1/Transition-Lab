@@ -7,3 +7,5 @@ Picks and specifies video transitions — zoom, spin, blur, flash, and hard cut 
 Run `/transition-lab` followed by the clips being joined, your editing app and the energy you want — or just say "Which transition should I use" or "My cuts feel jumpy".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
